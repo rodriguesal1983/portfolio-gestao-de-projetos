@@ -49,10 +49,13 @@ Os nomes com link abrem uma página detalhada. Os demais têm descrição resumi
 | # | Nome | Abordagem | Meu papel | Destaque |
 |---|------|-----------|-----------|----------|
 | 08 | [SES Leitos 2.0, gestão de leitos de UTI](projetos/ses-leitos.md) | Ágil (Scrum) | Analista de Negócios e Sistemas, atuando como PO | 20+ hospitais, 60% menos tempo na busca por leitos |
-| 09 | [Escola de Formação Continuada](projetos/escola-de-formacao-continuada.md) | Tradicional (preditiva) | PMO na estruturação do projeto | Projeto institucionalizado e em execução desde 2025 |
-| 10 | Minha Escola Conectada | Tradicional | Acompanhamento no portfólio | Monitoramento de prazos, riscos e status |
-| 11 | Avaliação Institucional 2026 | Tradicional | Acompanhamento no portfólio | Monitoramento de prazos, riscos e status |
-| 12 | Análises de dados para decisão na educação | Orientada a dados | Analista (Python, pandas, openpyxl) | Cruzamento entre cobertura de segurança escolar e contratos de vigilância; consolidação de investimentos por município |
+| 09 | Vigilantos, modernização do sistema de vigilância epidemiológica | Ágil (Scrum) | Analista de Negócios e Sistemas | Mais de 10 áreas de vigilância epidemiológica atendidas; consultas até 30% mais rápidas e mais de 40% menos inconsistências e duplicidades na base estadual (set/2022 a ago/2023) |
+| 10 | Conecta, Plataforma Integrada de Saúde | Ágil (Scrum) | Analista de Negócios e Sistemas | Módulo Judicial entregue como primeiro módulo da plataforma, base para substituir sistemas legados da Secretaria de Estado da Saúde de Santa Catarina (jul a ago/2022) |
+| 11 | Plano Diretor de Tecnologia da Informação 2021 a 2026 da Secretaria de Estado da Saúde de Santa Catarina | Tradicional | Administrador de Redes, líder técnico da modernização da infraestrutura lógica | Disponibilidade da rede próxima de 99%, até 30% menos tempo de resolução de incidentes críticos e mais de 5.000 usuários simultâneos (ago/2020 a jun/2022) |
+| 12 | [Escola de Formação Continuada](projetos/escola-de-formacao-continuada.md) | Tradicional (preditiva) | PMO na estruturação do projeto | Projeto institucionalizado e em execução desde 2025 |
+| 13 | Minha Escola Conectada | Tradicional | Acompanhamento no portfólio | Monitoramento de prazos, riscos e status |
+| 14 | Avaliação Institucional 2026 | Tradicional | Acompanhamento no portfólio | Monitoramento de prazos, riscos e status |
+| 15 | Análises de dados para decisão na educação | Orientada a dados | Analista (Python, pandas, openpyxl) | Cruzamento entre cobertura de segurança escolar e contratos de vigilância; consolidação de investimentos por município |
 
 ---
 
@@ -151,6 +154,40 @@ SILVA, André Luís Rodrigues da; COSTA, Thais Silva. Programa Universidade Grat
 | Pós-graduação em Gestão de Projetos | UNINTER | Concluída |
 | Pós-graduação em Redes de Computadores | UNINTER | Concluída |
 | Graduação em Gestão da Tecnologia da Informação | UNISUL | Concluída |
+
+**Formação complementar**
+
+| Curso | Instituição |
+|------|------|
+| Técnico em Redes de Computadores | Escola de Educação Profissional Maxwell |
+| Linux System Administration | 4Linux |
+| Linux Essentials | 4Linux |
+| Linux Fundamentals | 4Linux |
+| DevOps Essentials | 4Linux |
+| Containers Fundamentals | 4Linux |
+
+**Idiomas**, português (nativo) e inglês (intermediário).
+
+---
+
+## Certificações e cursos
+
+| Certificação ou curso | Emissor |
+|------|------|
+| Professional Scrum Product Owner I (PSPO I) | Scrum.org |
+| Professional Scrum Master I (PSM I) | Scrum.org |
+| Google Project Management Certificate | Google |
+| Practical Application of Gen AI for Project Managers | Project Management Institute |
+| Introduction to Cognitive Project Management in AI (CPMAI) | Project Management Institute |
+| Lean Six Sigma White Belt Professional Certification | CertiProf |
+| Gerenciamento de Projetos com Foco Estratégico | PMI Pernambuco Chapter |
+| Aprendendo a construir e priorizar o backlog de produtos com IA | PMI Brasil |
+| Lideranças do Futuro | Instituto Four |
+| Congresso Brasileiro de Gestão, Projetos e Liderança (CBGPL) 2025, participação | PMI Ceará e capítulos do PMI no Brasil |
+
+## Reconhecimentos
+
+- **PMI LATAM Excellence Awards 2024**, concedido ao projeto NextGen do PMI Pernambuco Chapter, no qual atuei como Analista de Projetos voluntário de outubro de 2023 a outubro de 2024.
 
 ---
 
