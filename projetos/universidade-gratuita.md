@@ -10,7 +10,7 @@
 
 ## Resumo
 
-O Universidade Gratuita oferece assistência financeira integral a estudantes de graduação em instituições comunitárias sem fins lucrativos. É um programa de grande escala, com ciclos semestrais de inscrição, concessão e renovação. Atuei no monitoramento gerencial, mantendo o status atualizado a cada etapa dos cronogramas e consolidando indicadores. O programa soma **240.229 inscrições**, **184.414 estudantes beneficiados** e **cerca de R$ 2,26 bilhões aplicados** entre 2023 e 2026. Também escrevi um estudo de caso acadêmico sobre o monitoramento do programa.
+O Universidade Gratuita oferece assistência financeira integral a estudantes de graduação em instituições comunitárias sem fins lucrativos. É um programa de grande escala, com ciclos semestrais de inscrição, concessão e renovação. Atuei no monitoramento gerencial, mantendo o status atualizado a cada etapa dos cronogramas e consolidando indicadores. O programa soma **240.229 inscrições**, **184.414 estudantes beneficiados** e **cerca de R$ 2,26 bilhões aplicados** entre 2023 e 2026. Também publiquei, em coautoria, um artigo sobre o monitoramento do programa nos Anais da 3ª Edição do Prêmio EPROJ/SEPLAN-SC.
 
 > Os números são do programa como um todo, construídos por muitas equipes. Minha contribuição foi o monitoramento e a qualidade da informação para a gestão.
 
@@ -36,7 +36,7 @@ O Universidade Gratuita oferece assistência financeira integral a estudantes de
 - **Monitoramento por ciclo**, cada semestre acompanhado pelas etapas do edital (renovação, correções, inscrição, análise documental, lista preliminar, recursos e resultado final).
 - **Status objetivo**, atualizações curtas e factuais no sistema estadual de gestão de projetos, sempre ligadas à etapa vigente e ao próximo marco.
 - **Consolidação de indicadores**, inscrições, beneficiados e valores aplicados, conferidos a partir dos relatórios e sistemas oficiais do programa.
-- **Produção de conhecimento**, estudo de caso acadêmico sobre o monitoramento gerencial do programa entre 2023 e 2026, revisado para fortalecer método e fundamentação.
+- **Produção de conhecimento**, artigo sobre o monitoramento gerencial do programa entre 2023 e maio de 2026, publicado nos Anais da 3ª Edição do Prêmio EPROJ/SEPLAN-SC (veja a seção [Artigos](../README.md#artigos)).
 
 ```mermaid
 flowchart LR
@@ -53,7 +53,7 @@ flowchart LR
 
 ## Desafios e como contornei
 
-**Números que mudam e se confundem.** Em um programa desse porte, "inscrições" e "beneficiados" são indicadores diferentes e fáceis de misturar. Ao revisar o estudo de caso, identifiquei e corrigi valores consolidados que estavam divergentes, separando com clareza inscrições, beneficiados e investimento. Esse cuidado passou a orientar também os reportes à gestão.
+**Números que mudam e se confundem.** Em um programa desse porte, "inscrições" e "beneficiados" são indicadores diferentes e fáceis de misturar. Ao revisar o artigo, identifiquei e corrigi valores consolidados que estavam divergentes, separando com clareza inscrições, beneficiados e investimento. Esse cuidado passou a orientar também os reportes à gestão.
 
 ## Resultados e métricas
 
@@ -77,7 +77,7 @@ xychart-beta
 |---|---|
 | Investimento aplicado (2023 a 2026) | **cerca de R$ 2,26 bilhões** (ago/2026) |
 | Crescimento de beneficiados, 2023 a 2026 | de 4,5 mil para 71,8 mil por ano |
-| Produção acadêmica | estudo de caso sobre o monitoramento gerencial do programa |
+| Produção acadêmica | artigo publicado nos Anais da 3ª Edição do Prêmio EPROJ/SEPLAN-SC (2026) |
 
 *Dados de 2026 com referência em maio de 2026. O total de beneficiados vem da consolidação oficial do programa.*
 
