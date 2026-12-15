@@ -125,8 +125,8 @@ SILVA, André Luís Rodrigues da; COSTA, Thais Silva. Programa Universidade Grat
 
 ## Abordagens e ferramentas
 
-- **Metodologias**, Scrum, Kanban, PMBOK (6ª e 7ª edições), metodologia de projetos públicos do EPROJ/SEPLAN, Design Thinking, BPMN, Lean Six Sigma (White Belt)
-- **Artefatos**, Termo de Abertura, PM Canvas, EAP, matriz RACI, matriz de riscos, cronograma, critérios de aceite (DoR e DoD), status report
+- **Metodologias**, Scrum, Kanban, PMBOK, PDCA, metodologia de projetos públicos do EPROJ/SEPLAN, Design Thinking, BPMN, Lean Six Sigma (White Belt)
+- **Artefatos**, Termo de Abertura, PM Canvas, matriz RACI, matriz de riscos, cronograma, critérios de aceite (DoR e DoD), status report
 - **Ferramentas**, Jira, Salesforce, Power BI, Excel, Google Workspace, Python (pandas, openpyxl), SQL, Mermaid, sistema estadual de gestão de projetos (Projeta)
 
 ---
