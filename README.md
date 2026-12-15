@@ -1,6 +1,8 @@
 # Portfólio de Gestão de Projetos | André Luís Rodrigues da Silva
 
 **Gestor de Projetos | PMO | Agilidade**
+🌐 **[Ver o portfólio em formato de site](https://rodriguesal1983.github.io/portfolio-gestao-de-projetos/)**
+
 São José, SC, Brasil · [LinkedIn](https://www.linkedin.com/in/andre-rodrigues-gestaodeprojetos-pspo-psm) · PSM I · PSPO I · Google Project Management
 
 Mais de 23 anos em TI, da infraestrutura de telecom à gestão de portfólios estratégicos no setor público e à gestão de produtos digitais em fintech. Aqui estão os portfólios, programas e projetos dos quais participei, mostrando como planejo, executo e entrego resultados lidando com escopo, prazo, custo, riscos e pessoas. Também reúno meus artigos, minha experiência em docência e meu trabalho voluntário em gestão de projetos.
@@ -163,6 +165,8 @@ Este material respeita a confidencialidade das organizações. Não há valores 
 ```
 portfolio-gestao-de-projetos/
 ├── README.md
+├── docs/
+│   └── index.html             ← site do portfólio (GitHub Pages)
 ├── projetos/
 │   ├── portfolio-estrategico-educacao.md
 │   ├── nexxera-engenharia-de-software-conectividade.md

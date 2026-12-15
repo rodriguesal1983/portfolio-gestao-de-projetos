@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>André Luís Rodrigues da Silva | Gestor de Projetos, PMO e Agilidade</title>
+<meta name="description" content="Portfólio de gestão de projetos de André Luís Rodrigues da Silva. Portfólios, programas e projetos com resultados medidos no setor público e em fintech.">
+<meta property="og:title" content="André Luís Rodrigues da Silva | Portfólio de Gestão de Projetos">
+<meta property="og:description" content="Portfólios, programas e projetos com resultados medidos: 50+ projetos estratégicos, 20+ hospitais, 184 mil estudantes beneficiados.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0f1c2e; --ink-2:#33445c; --muted:#6a7a90; --line:#e3e8ef;
+  --bg:#f7f8fa; --card:#ffffff; --navy:#10233f; --accent:#0e8a7d; --accent-soft:#e3f4f1;
+  --gold:#c08a2e; --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.2}
+h2{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:8px}
+.lead{color:var(--muted);max-width:720px;margin-bottom:32px}
+section{padding:72px 0}
+section:nth-of-type(even){background:#fff}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(16,35,63,.96);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav .brand{color:#fff;font-weight:700;font-size:.95rem}
+nav ul{display:flex;gap:22px;list-style:none}
+nav ul a{color:#c9d4e3;font-size:.88rem;font-weight:500}
+nav ul a:hover{color:#fff;text-decoration:none}
+@media(max-width:860px){nav ul{display:none}}
+
+/* hero */
+.hero{background:linear-gradient(135deg,#10233f 0%,#16375f 60%,#0e5a5a 100%);color:#fff;padding:96px 0 80px}
+.hero .eyebrow{color:#8fd8cc;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;margin-bottom:14px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:14px}
+.hero .role{font-size:clamp(1.05rem,2vw,1.3rem);color:#dbe5f1;margin-bottom:20px}
+.hero p.pitch{max-width:720px;color:#c3d0e0;margin-bottom:32px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;font-size:.95rem}
+.btn.primary{background:#fff;color:var(--navy)}
+.btn.ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.badge{font-size:.78rem;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.1);color:#e6eef7;border:1px solid rgba(255,255,255,.18)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-44px;position:relative;z-index:2}
+.stat{background:#fff;border-radius:var(--radius);padding:22px;box-shadow:0 8px 24px rgba(15,28,46,.08);border:1px solid var(--line)}
+.stat b{display:block;font-family:Fraunces,serif;font-size:2rem;color:var(--navy);line-height:1.1}
+.stat span{font-size:.86rem;color:var(--muted)}
+@media(max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* filters + cards */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filters button{font:inherit;font-size:.88rem;font-weight:600;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer}
+.filters button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 10px 28px rgba(15,28,46,.09);transform:translateY(-2px)}
+.card .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:8px}
+.tag{white-space:nowrap;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.tag.portfolio{background:#e8eefb;color:#2b4f9e}
+.tag.programa{background:#fbf1e0;color:#8a5d12}
+.tag.projeto{background:var(--accent-soft);color:#0b6a60}
+.num{font-size:.8rem;color:var(--muted);font-weight:600;white-space:nowrap}
+#volunteer{grid-template-columns:repeat(2,1fr)}
+@media(max-width:860px){#volunteer{grid-template-columns:1fr}}
+.card h3{font-size:1.15rem;margin-bottom:6px}
+.card .meta{font-size:.83rem;color:var(--muted);margin-bottom:12px}
+.card p{font-size:.93rem;color:var(--ink-2);margin-bottom:16px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:18px}
+.kpi{background:var(--bg);border-radius:10px;padding:10px}
+.kpi b{display:block;font-size:.98rem;color:var(--navy);white-space:nowrap}
+.kpi span{font-size:.72rem;color:var(--muted);line-height:1.3;display:block}
+.card .more{margin-top:auto;font-weight:600;font-size:.9rem}
+.card.light .kpis{display:none}
+
+/* matrix */
+.matrix{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);font-size:.88rem}
+.matrix th,.matrix td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:center}
+.matrix th{background:var(--navy);color:#fff;font-weight:600;font-size:.8rem}
+.matrix td:first-child,.matrix th:first-child{text-align:left}
+.lvl{display:inline-block;width:26px;height:26px;border-radius:7px}
+.l3{background:var(--accent)} .l2{background:#7fc6bc} .l1{background:#d6ece8}
+.legend{display:flex;flex-wrap:wrap;gap:18px;font-size:.86rem;color:var(--ink-2);margin-bottom:16px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend .lvl{width:16px;height:16px;border-radius:4px}
+.scroll{overflow-x:auto}
+
+/* lists */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.panel h3{font-size:1.1rem;margin-bottom:8px}
+.panel .meta{font-size:.83rem;color:var(--muted);margin-bottom:10px}
+.panel p,.panel li{font-size:.93rem;color:var(--ink-2)}
+.panel ul{padding-left:18px}
+.panel li{margin-bottom:6px}
+.ref{font-size:.8rem;color:var(--muted);margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
+
+/* timeline */
+.timeline{position:relative;padding-left:28px}
+.timeline:before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl{position:relative;margin-bottom:24px}
+.tl:before{content:"";position:absolute;left:-26px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+.tl .when{font-size:.8rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.05em}
+.tl h3{font-size:1.05rem;font-family:Inter,sans-serif;font-weight:700}
+.tl p{font-size:.9rem;color:var(--ink-2)}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:999px;font-size:.85rem;color:var(--ink-2)}
+
+footer{background:var(--navy);color:#c9d4e3;padding:56px 0}
+footer h2{color:#fff}
+footer .note{font-size:.82rem;color:#8ea0b8;margin-top:28px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <span class="brand">André Luís Rodrigues da Silva</span>
+    <ul>
+      <li><a href="#trabalhos">Trabalhos</a></li>
+      <li><a href="#competencias">Competências</a></li>
+      <li><a href="#artigos">Artigos</a></li>
+      <li><a href="#docencia">Docência</a></li>
+      <li><a href="#voluntariado">Voluntariado</a></li>
+      <li><a href="#trajetoria">Trajetória</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Portfólio de Gestão de Projetos</div>
+    <h1>André Luís Rodrigues da Silva</h1>
+    <div class="role">Gestor de Projetos | PMO | Agilidade</div>
+    <p class="pitch">Mais de 23 anos em TI, da infraestrutura de telecom à gestão de portfólios estratégicos no setor público e à gestão de produtos digitais em fintech. Transformo necessidades de negócio em entregas com resultados medidos, cuidando de escopo, prazo, custo, riscos e pessoas.</p>
+    <div class="btns">
+      <a class="btn primary" href="#trabalhos">Ver trabalhos</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/andre-rodrigues-gestaodeprojetos-pspo-psm" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/rodriguesal1983/portfolio-gestao-de-projetos" target="_blank" rel="noopener">Repositório</a>
+    </div>
+    <div class="badges">
+      <span class="badge">PSM I</span><span class="badge">PSPO I</span><span class="badge">Google Project Management</span>
+      <span class="badge">Lean Six Sigma White Belt</span><span class="badge">Generative AI for Project Managers (PMI)</span>
+      <span class="badge">São José, SC</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>50+</b><span>projetos estratégicos em portfólio monitorado</span></div>
+    <div class="stat"><b>20+</b><span>hospitais com sistema de gestão de leitos implantado</span></div>
+    <div class="stat"><b>184 mil</b><span>estudantes beneficiados em programa acompanhado</span></div>
+    <div class="stat"><b>8 → 1 dia</b><span>mediana de resolução de chamados em fintech</span></div>
+  </div>
+</div>
+
+<section id="trabalhos">
+  <div class="wrap">
+    <h2>Portfólios, Programas e Projetos</h2>
+    <p class="lead">Cada cartão traz o contexto, meu papel e os resultados principais. Os que têm caso completo levam a uma página com planejamento, riscos, stakeholders e aprendizados.</p>
+    <div class="filters" role="tablist">
+      <button class="on" data-f="all">Todos</button>
+      <button data-f="portfolio">Portfólios</button>
+      <button data-f="programa">Programas</button>
+      <button data-f="projeto">Projetos</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="competencias">
+  <div class="wrap">
+    <h2>Competências demonstradas</h2>
+    <p class="lead">Quanto cada competência pesou em cada trabalho com caso completo. Não é nota de desempenho, e sim onde está o foco da minha atuação.</p>
+    <div class="legend">
+      <span><i class="lvl l3"></i>Foco central</span>
+      <span><i class="lvl l2"></i>Presente</span>
+      <span><i class="lvl l1"></i>Pontual</span>
+    </div>
+    <div class="scroll"><table class="matrix" id="matrix"></table></div>
+  </div>
+</section>
+
+<section id="artigos">
+  <div class="wrap">
+    <h2>Artigos</h2>
+    <p class="lead">Publicados nos Anais da 3ª Edição do Prêmio EPROJ/SEPLAN-SC, Secretaria de Estado do Planejamento de Santa Catarina, 2026. ISBN 978-65-985722-9-7.</p>
+    <div class="two">
+      <div class="panel">
+        <h3>Adaptação metodológica na gestão de projetos públicos: a trajetória metodológica do Escritório de Gestão de Projetos de Santa Catarina (EPROJ) à luz do PMBOK®</h3>
+        <div class="meta">Eixo Inovação na Gestão Pública · p. 45 a 50</div>
+        <p>Estudo de caso que acompanha a evolução das edições 6, 7 e 8 do PMBOK® e a expansão do EPROJ para as secretarias por meio dos Núcleos de Projetos. Mostra que PMOs públicos funcionam melhor como prestadores de serviço adaptáveis, com o tailoring como eixo de governança e uma metodologia mínima baseada em artefatos essenciais.</p>
+        <div class="ref">SILVA, André Luís Rodrigues da; COSTA, Thais Silva. In: PRIM, M. A.; SERRAGLIO, J. P.; CORRÊA, V. S. (org.). Anais da 3ª Edição do Prêmio EPROJ/SEPLAN-SC. Florianópolis: SEPLAN, 2026. p. 45-50.</div>
+      </div>
+      <div class="panel">
+        <h3>Programa Universidade Gratuita em Santa Catarina: análise do monitoramento de benefícios e investimentos com apoio gerencial do Núcleo de Projetos</h3>
+        <div class="meta">Eixo Eficiência e Otimização de Recursos · p. 214 a 221</div>
+        <p>Pesquisa documental e descritiva sobre a execução do programa entre 2023 e maio de 2026, com mais de 240,2 mil inscrições, 184,4 mil estudantes beneficiados e R$ 2,3 bilhões pagos. Mostra o papel do monitoramento contínuo na governança e na transparência da política pública.</p>
+        <div class="ref">SILVA, André Luís Rodrigues da; COSTA, Thais Silva. In: PRIM, M. A.; SERRAGLIO, J. P.; CORRÊA, V. S. (org.). Anais da 3ª Edição do Prêmio EPROJ/SEPLAN-SC. Florianópolis: SEPLAN, 2026. p. 214-221.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="docencia">
+  <div class="wrap">
+    <h2>Docência</h2>
+    <p class="lead">SENAI/SC, Especialista em Ensino II, de nov/2024 a fev/2026, nas unidades de São José e Palhoça.</p>
+    <div class="stats" style="margin:0 0 24px">
+      <div class="stat"><b>300+</b><span>alunos atendidos</span></div>
+      <div class="stat"><b>~200</b><span>concluintes</span></div>
+      <div class="stat"><b>20+</b><span>alunos sem experiência prévia programando em Python com autonomia</span></div>
+      <div class="stat"><b>2</b><span>turmas corporativas fechadas (Intelbras e Olsen)</span></div>
+    </div>
+    <div class="two">
+      <div class="panel">
+        <h3>Cursos e unidades curriculares</h3>
+        <ul>
+          <li>Técnico em IoT (programa ScTec), Técnico em Desenvolvimento de Sistemas, curso técnico integrado SESI/SENAI e FIC em Python</li>
+          <li>Redes de Comunicação, Redes de Computadores, Infraestrutura de TI e IoT</li>
+          <li>Implantação de Sistemas, Banco de Dados, Lógica de Programação, Python, Gestão de Projetos e Metodologias Ágeis</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Projetos e turmas corporativas</h3>
+        <ul>
+          <li>Projetos integradores com sensores e programação em linguagem C</li>
+          <li>Turmas fechadas de Redes para a Intelbras (16 participantes) e a Olsen (13 participantes)</li>
+          <li>Planejamento alinhado à coordenação pedagógica, com todo o material de aula produzido por mim</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="voluntariado">
+  <div class="wrap">
+    <h2>Voluntariado no PMI</h2>
+    <p class="lead">Atuação voluntária em gestão de projetos nos capítulos de Pernambuco e de Santa Catarina.</p>
+    <div class="grid" id="volunteer"></div>
+  </div>
+</section>
+
+<section id="trajetoria">
+  <div class="wrap">
+    <h2>Trajetória e formação</h2>
+    <div class="two" style="margin-top:24px">
+      <div class="timeline">
+        <div class="tl"><div class="when">ago/2026 a dez/2026</div><h3>Product Owner, Analista de Negócios · Nexxera</h3><p>Engenharia de Software em ecossistema de pagamentos, cobranças, supply chain e crédito.</p></div>
+        <div class="tl"><div class="when">out/2025 a ago/2026</div><h3>Especialista em Gestão de Projetos · Secretaria de Estado do Planejamento de Santa Catarina (EPROJ/SEPLAN)</h3><p>Alocado na Secretaria de Estado da Educação de Santa Catarina, no PMO do portfólio estratégico.</p></div>
+        <div class="tl"><div class="when">nov/2024 a fev/2026</div><h3>Especialista em Ensino II · SENAI/SC</h3><p>Docência em redes, IoT, programação e gestão de projetos.</p></div>
+        <div class="tl"><div class="when">ago/2020 a nov/2024</div><h3>Analista de Negócios e Sistemas, Analista de Projetos · Secretaria de Estado da Saúde de Santa Catarina</h3><p>Da análise de redes à gestão de produtos digitais da saúde, com até 4 equipes ágeis simultâneas.</p></div>
+        <div class="tl"><div class="when">2003 a 2020</div><h3>Especialista em Infraestrutura e Telecom</h3><p>BRTelecom, NET, Oi, Algar e Vivo.</p></div>
+      </div>
+      <div>
+        <div class="panel" style="margin-bottom:20px">
+          <h3>Formação</h3>
+          <ul>
+            <li><b>Mestrado Profissional em Informática (PPGI)</b>, UTFPR, área de concentração Computação Aplicada, linha de pesquisa Engenharia de Software, em andamento</li>
+            <li><b>MBA em Engenharia de Software</b>, UTFPR</li>
+            <li><b>Pós-graduação em Gestão de Projetos</b>, UNINTER</li>
+            <li><b>Pós-graduação em Redes de Computadores</b>, UNINTER</li>
+            <li><b>Graduação em Gestão da Tecnologia da Informação</b>, UNISUL</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Métodos e ferramentas</h3>
+          <div class="chips" style="margin-top:8px">
+            <span class="chip">Scrum</span><span class="chip">Kanban</span><span class="chip">PMBOK 6ª e 7ª</span><span class="chip">Tailoring</span><span class="chip">Design Thinking</span><span class="chip">BPMN</span><span class="chip">PM Canvas</span><span class="chip">EAP</span><span class="chip">RACI</span><span class="chip">Matriz de riscos</span><span class="chip">Jira</span><span class="chip">GitLab</span><span class="chip">Salesforce</span><span class="chip">Power BI</span><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Claude Code</span><span class="chip">Google Workspace</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contato">
+  <div class="wrap">
+    <h2>Vamos conversar?</h2>
+    <p style="margin:10px 0 24px;max-width:640px">Busco posições de Gestor de Projetos, PMO, Product Owner e Analista de Negócios. Fale comigo pelo LinkedIn.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://www.linkedin.com/in/andre-rodrigues-gestaodeprojetos-pspo-psm" target="_blank" rel="noopener">Falar no LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/rodriguesal1983/portfolio-gestao-de-projetos" target="_blank" rel="noopener">Ver repositório</a>
+    </div>
+    <p class="note">Confidencialidade, este material não traz valores orçamentários restritos, números internos de projetos, nomes de pessoas, dados de estudantes, pacientes ou clientes, nem informações proprietárias de empresas. Quando um resultado pertence ao programa como um todo, isso está indicado no caso.</p>
+  </div>
+</footer>
+
+<script>
+const REPO="https://github.com/rodriguesal1983/portfolio-gestao-de-projetos/blob/main/projetos/";
+const items=[
+ {n:"01",t:"portfolio",name:"Portfólio estratégico da Secretaria de Estado da Educação de Santa Catarina",meta:"Especialista em Gestão de Projetos (PMO) · Tradicional/híbrida",desc:"PMO de um portfólio com mais de 50 projetos simultâneos. Padronizei o planejamento, monitorei prazos, riscos e indicadores e levei à alta gestão uma visão confiável do andamento.",k:[["50+","projetos estratégicos"],["4","artefatos padronizados"],["Python","cruzamento de bases"]],f:"portfolio-estrategico-educacao.md"},
+ {n:"02",t:"portfolio",name:"Engenharia de Software e conectividade financeira na Nexxera",meta:"Product Owner, Analista de Negócios · Ágil e sustentação",desc:"Produtos de troca de arquivos entre empresas e instituições financeiras. Priorizei o backlog, alinhei negócio, engenharia e operações, defini critérios de aceite e validei as entregas.",k:[["-63%","conexões abertas no banco"],["12x","detecção de falha bancária"],["11% → 0","divergência em relatórios"]],f:"nexxera-engenharia-de-software-conectividade.md"},
+ {n:"03",t:"programa",name:"Programa Estadual de Combate à Violência contra a Mulher",meta:"PMO dos projetos educacionais · Programa intersetorial",desc:"Estruturei e acompanhei os projetos da educação em um programa com várias secretarias e alta visibilidade, com datas fixas no calendário.",k:[["830","de 1.038 escolas"],["519","comunidades escolares"],["4","projetos estruturados"]],f:"programa-estadual-combate-violencia-contra-mulher.md"},
+ {n:"04",t:"programa",name:"Programa Estadual de Escolas Cívico-Militares",meta:"PMO, implantação e monitoramento · Preditiva em ondas",desc:"Implantação integrando a rede estadual à Polícia Militar e ao Corpo de Bombeiros, com linha de base única conciliando anúncios e lista oficial.",k:[["33","escolas implantadas"],["21","era a meta"],["R$ 0","de investimento"]],f:"escolas-civico-militares.md"},
+ {n:"05",t:"programa",name:"Programa Universidade Gratuita",meta:"PMO, monitoramento e reporte · Ciclos semestrais",desc:"Monitoramento gerencial de um programa de assistência financeira integral a estudantes de graduação, com status por etapa e indicadores consolidados.",k:[["184 mil","beneficiados"],["240 mil","inscrições"],["R$ 2,26 bi","aplicados"]],f:"universidade-gratuita.md"},
+ {n:"06",t:"programa",name:"FUMDESC e UNIEDU",meta:"PMO, monitoramento e reporte · Ciclos semestrais",desc:"Acompanhamento de dois programas de bolsas do ensino superior, com prazos separados por programa e por público.",k:[["55 mil","beneficiados no FUMDESC"],["R$ 515 mi","aplicados no FUMDESC"],["2","ciclos por ano"]],f:"fumdesc-e-uniedu.md"},
+ {n:"07",t:"programa",name:"CaTec, expansão da educação profissional",meta:"Acompanhamento no portfólio",desc:"Expansão de vagas em cursos técnicos integrados ao ensino médio na rede estadual e por meio de parcerias.",k:[["35.353","matrículas na rede"],["2.688","via parcerias"],["2026","ano de referência"]]},
+ {n:"08",t:"projeto",name:"SES Leitos 2.0, gestão de leitos de UTI",meta:"Analista de Negócios e Sistemas, atuando como PO · Scrum",desc:"Sistema que deu à regulação médica visibilidade em tempo real dos leitos de UTI na rede pública estadual, em cerca de 1 ano, com time de 6 pessoas.",k:[["20+","hospitais"],["-60%","tempo de busca por leitos"],["8 mi","habitantes cobertos"]],f:"ses-leitos.md"},
+ {n:"09",t:"projeto",name:"Escola de Formação Continuada",meta:"PMO na estruturação · Preditiva",desc:"Institucionalização da formação continuada de professores e gestores da rede estadual, superando resistência na iniciação com PM Canvas construído em conjunto.",k:[["2025","em execução desde"],["~43%","execução em ago/2026"],["11","pessoas na equipe"]],f:"escola-de-formacao-continuada.md"},
+ {n:"10",t:"projeto",light:true,name:"Minha Escola Conectada",meta:"Acompanhamento no portfólio",desc:"Monitoramento de prazos, riscos e status no portfólio estratégico."},
+ {n:"11",t:"projeto",light:true,name:"Avaliação Institucional 2026",meta:"Acompanhamento no portfólio",desc:"Monitoramento de prazos, riscos e status no portfólio estratégico."},
+ {n:"12",t:"projeto",light:true,name:"Análises de dados para decisão na educação",meta:"Python, pandas e openpyxl",desc:"Cruzamento entre a cobertura de segurança escolar e os contratos de vigilância, e consolidação de investimentos por município."}
+];
+const label={portfolio:"Portfólio",programa:"Programa",projeto:"Projeto"};
+const grid=document.getElementById("grid");
+function render(f){
+  grid.innerHTML=items.filter(i=>f==="all"||i.t===f).map(i=>`
+   <article class="card${i.light?" light":""}">
+     <div class="top"><span class="tag ${i.t}">${label[i.t]}</span><span class="num">${i.n}</span></div>
+     <h3>${i.name}</h3><div class="meta">${i.meta}</div><p>${i.desc}</p>
+     ${i.k?`<div class="kpis">${i.k.map(k=>`<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join("")}</div>`:""}
+     ${i.f?`<a class="more" href="${REPO+i.f}" target="_blank" rel="noopener">Ver caso completo →</a>`:""}
+   </article>`).join("");
+}
+document.querySelectorAll(".filters button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".filters button").forEach(x=>x.classList.remove("on"));b.classList.add("on");render(b.dataset.f);
+});
+render("all");
+
+const cols=["Escopo e requisitos","Prazo e cronograma","Custos e recursos","Riscos","Pessoas e stakeholders","Gestão da mudança","Dados e indicadores"];
+const m=[
+ ["Portfólio estratégico da Secretaria de Estado da Educação",[2,3,2,3,3,1,3]],
+ ["Engenharia de Software e conectividade financeira na Nexxera",[3,2,1,3,3,2,3]],
+ ["Programa Estadual de Combate à Violência contra a Mulher",[2,3,1,2,3,3,2]],
+ ["Programa Estadual de Escolas Cívico-Militares",[2,3,2,2,3,2,3]],
+ ["Programa Universidade Gratuita",[1,3,3,2,2,1,3]],
+ ["FUMDESC e UNIEDU",[1,3,3,2,2,1,3]],
+ ["SES Leitos 2.0",[3,2,2,2,3,3,2]],
+ ["Escola de Formação Continuada",[3,3,1,2,3,3,2]]
+];
+const word={3:"Foco central",2:"Presente",1:"Pontual"};
+document.getElementById("matrix").innerHTML="<tr><th>Trabalho</th>"+cols.map(c=>`<th>${c}</th>`).join("")+"</tr>"+
+ m.map(r=>`<tr><td>${r[0]}</td>${r[1].map(v=>`<td><i class="lvl l${v}" title="${word[v]}" aria-label="${word[v]}"></i></td>`).join("")}</tr>`).join("");
+
+const vol=[
+ ["NextGen","PMI Pernambuco Chapter","Analista de Projetos","out/2023 a out/2024","Projeto reconhecido no PMI LATAM Excellence Awards 2024."],
+ ["Voluntário em Foco","PMI Santa Catarina Chapter","Diretor de Projeto","2024 a 2026","Estruturação da iniciativa com Termo de Abertura e PM Canvas."],
+ ["Programa Agentes de Mudança, em parceria com a UFSC","PMI Santa Catarina Chapter","Mentor","1º semestre de 2026","Mentoria de alunos de Gerenciamento de Projetos da Engenharia de Produção em soluções para organizações da sociedade civil."],
+ ["Diretoria de Voluntariado","PMI Santa Catarina Chapter","Diretor de Voluntariado","fev/2026 até hoje","Gestão do programa de voluntariado do capítulo."]
+];
+document.getElementById("volunteer").innerHTML=vol.map(v=>`
+ <article class="card"><div class="top"><span class="tag projeto">${v[2]}</span><span class="num">${v[3]}</span></div>
+ <h3>${v[0]}</h3><div class="meta">${v[1]}</div><p>${v[4]}</p></article>`).join("");
+</script>
+</body>
+</html>
