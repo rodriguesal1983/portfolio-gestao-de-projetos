@@ -66,14 +66,15 @@ flowchart TD
 | Artefatos padronizados no portfólio | PM Canvas, EAP, matriz de riscos e cronograma |
 | Análises de dados automatizadas | cruzamento de bases de segurança escolar e consolidação de investimentos municipais |
 
-**Resultados de programas do portfólio que acompanhei** *(resultados do programa como um todo, construídos por muitas equipes)*
+**Projetos do portfólio detalhados neste repositório**
 
-| Programa | Resultado |
-|---|---|
-| Escolas Cívico-Militares | **33 escolas** em ago/2026, acima da meta inicial de 21 unidades |
-| Universidade Gratuita | 240.229 matrículas, 184.414 estudantes beneficiados e R$ 2,3 bilhões aplicados (dados consolidados) |
-| Escola de Formação Continuada | detalhado no [Caso 03](03-escola-de-formacao-continuada.md) |
-| Catarinas por Elas | detalhado no [Caso 04](04-catarinas-por-elas.md) |
+| Projeto | Destaque | Caso |
+|---|---|---|
+| Escola de Formação Continuada | projeto institucionalizado e em execução | [Caso 03](03-escola-de-formacao-continuada.md) |
+| Programa Estadual de Combate à Violência contra a Mulher | 830 de 1.038 escolas alcançadas em uma das ações | [Caso 04](04-programa-combate-violencia-contra-mulher.md) |
+| Escolas Cívico-Militares | 33 escolas, acima da meta de 21 | [Caso 05](05-escolas-civico-militares.md) |
+| Universidade Gratuita | 184.414 beneficiados | [Caso 06](06-universidade-gratuita.md) |
+| FUMDESC e UNIEDU | 55.209 beneficiados no FUMDESC | [Caso 07](07-fumdesc-e-uniedu.md) |
 
 ## 6. Aprendizados
 

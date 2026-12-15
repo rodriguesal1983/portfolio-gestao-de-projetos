@@ -3,7 +3,7 @@
 **Gestor de Projetos | PMO | Agilidade**
 São José, SC, Brasil · [LinkedIn](https://www.linkedin.com/in/andre-rodrigues-gestaodeprojetos-pspo-psm) · PSM I · PSPO I · Google Project Management
 
-Mais de 23 anos em TI, da infraestrutura de telecom à gestão de portfólios estratégicos no setor público e à gestão de produtos digitais em fintech. Este repositório reúne **estudos de caso** que mostram como planejo, executo e entrego resultados lidando com escopo, prazo, custo, riscos e pessoas.
+Mais de 23 anos em TI, da infraestrutura de telecom à gestão de portfólios estratégicos no setor público e à gestão de produtos digitais em fintech. Este repositório reúne **estudos de caso reais** que mostram como planejo, executo e entrego resultados lidando com escopo, prazo, custo, riscos e pessoas.
 
 ---
 
@@ -29,23 +29,24 @@ Cada caso segue o mesmo roteiro, para facilitar a comparação:
 | 01 | [SES Leitos 2.0, gestão de leitos de UTI](casos/01-ses-leitos.md) | Ágil (Scrum) | Analista de Negócios e Sistemas, atuando como PO | 20+ hospitais, 60% menos tempo na busca por leitos |
 | 02 | [Governança de portfólio estratégico na educação](casos/02-portfolio-estrategico-educacao.md) | Tradicional/híbrida (PMBOK adaptado) | Especialista em Gestão de Projetos (PMO) | 50+ projetos monitorados com reporte à alta gestão |
 | 03 | [Escola de Formação Continuada](casos/03-escola-de-formacao-continuada.md) | Tradicional (preditiva) | PMO na estruturação do projeto | Projeto institucionalizado e em execução desde 2025 |
-| 04 | [Programa Catarinas por Elas](casos/04-catarinas-por-elas.md) | Programa intersetorial | PMO dos projetos educacionais | 830 de 1.038 escolas alcançadas em uma das ações |
-| 05 | [Implantação de ERP *(estudo de caso simulado)*](casos/05-implantacao-erp-simulacao.md) | Preditiva com ciclo completo | Gerente de projeto (simulação acadêmica) | 9 artefatos, da iniciação ao encerramento |
-
-> O caso 05 é uma **simulação acadêmica** e está identificado como tal. Os casos 01 a 04 são projetos reais.
+| 04 | [Programa Estadual de Combate à Violência contra a Mulher](casos/04-programa-combate-violencia-contra-mulher.md) | Programa intersetorial | PMO dos projetos educacionais | 830 de 1.038 escolas alcançadas em uma das ações |
+| 05 | [Escolas Cívico-Militares](casos/05-escolas-civico-militares.md) | Preditiva, implantação em ondas | PMO, apoio à implantação e monitoramento | 33 escolas implantadas, meta era 21 |
+| 06 | [Programa Universidade Gratuita](casos/06-universidade-gratuita.md) | Monitoramento de programa em ciclos | PMO, monitoramento e reporte | 184.414 beneficiados, R$ 2,26 bi aplicados |
+| 07 | [FUMDESC e UNIEDU](casos/07-fumdesc-e-uniedu.md) | Monitoramento de programas em ciclos | PMO, monitoramento e reporte | 55.209 beneficiados no FUMDESC |
 
 ---
 
 ## Competências demonstradas por caso
 
-| Dimensão | 01 Leitos | 02 Portfólio | 03 Formação | 04 Catarinas | 05 ERP |
-|----------|:---------:|:------------:|:-----------:|:------------:|:------:|
-| Escopo e requisitos | ●●● | ●● | ●●● | ●● | ●●● |
-| Prazo e cronograma | ●● | ●●● | ●●● | ●●● | ●●● |
-| Custos e recursos | ●● | ●● | ● | ● | ●● |
-| Riscos | ●● | ●●● | ●● | ●● | ●●● |
-| Pessoas e stakeholders | ●●● | ●●● | ●●● | ●●● | ●● |
-| Gestão da mudança | ●●● | ● | ●●● | ●●● | ●● |
+| Dimensão | 01 Leitos | 02 Portfólio | 03 Formação | 04 Violência contra a Mulher | 05 Cívico-Militares | 06 Univ. Gratuita | 07 FUMDESC/UNIEDU |
+|----------|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Escopo e requisitos | ●●● | ●● | ●●● | ●● | ●● | ● | ● |
+| Prazo e cronograma | ●● | ●●● | ●●● | ●●● | ●●● | ●●● | ●●● |
+| Custos e recursos | ●● | ●● | ● | ● | ●● | ●●● | ●●● |
+| Riscos | ●● | ●●● | ●● | ●● | ●● | ●● | ●● |
+| Pessoas e stakeholders | ●●● | ●●● | ●●● | ●●● | ●●● | ●● | ●● |
+| Gestão da mudança | ●●● | ● | ●●● | ●●● | ●● | ● | ● |
+| Dados e indicadores | ●● | ●●● | ●● | ●● | ●●● | ●●● | ●●● |
 
 `●●●` foco central do caso · `●●` presente · `●` pontual
 
@@ -54,8 +55,8 @@ Cada caso segue o mesmo roteiro, para facilitar a comparação:
 ## Abordagens e ferramentas
 
 - **Metodologias**, Scrum, Kanban, PMBOK (6ª e 7ª edições), metodologia de projetos públicos do EPROJ/SEPLAN, Design Thinking, BPMN, Lean Six Sigma (White Belt)
-- **Artefatos**, Termo de Abertura, PM Canvas, EAP, matriz RACI, matriz de riscos, cronograma, critérios de aceite (DoR e DoD), termo de encerramento
-- **Ferramentas**, Jira, Salesforce, Power BI, Excel, Google Workspace, Python (pandas, openpyxl), SQL, Mermaid, sistema estadual de gestão de projetos
+- **Artefatos**, Termo de Abertura, PM Canvas, EAP, matriz RACI, matriz de riscos, cronograma, critérios de aceite (DoR e DoD), status report
+- **Ferramentas**, Jira, Salesforce, Power BI, Excel, Google Workspace, Python (pandas, openpyxl), SQL, Mermaid, sistema estadual de gestão de projetos (Projeta)
 
 ---
 
@@ -76,7 +77,7 @@ Cada caso segue o mesmo roteiro, para facilitar a comparação:
 
 ## Confidencialidade
 
-Este material respeita a confidencialidade das organizações. Não há valores orçamentários restritos, nomes de pessoas, dados de pacientes ou informações internas. Os programas públicos citados são iniciativas de divulgação oficial, e os números apresentados são indicadores de entrega, não dados sigilosos. Quando um resultado pertence ao programa como um todo, e não apenas à minha atuação, isso está indicado no texto.
+Este material respeita a confidencialidade das organizações. Não há valores orçamentários restritos, nomes de pessoas, dados de estudantes, pacientes ou escolas individualizadas, nem informações internas. Os programas citados são públicos e de divulgação oficial, e os números apresentados são indicadores de entrega. Quando um resultado pertence ao programa como um todo, e não apenas à minha atuação, isso está indicado no caso.
 
 ---
 
@@ -89,8 +90,10 @@ portfolio-gestao-de-projetos/
 │   ├── 01-ses-leitos.md
 │   ├── 02-portfolio-estrategico-educacao.md
 │   ├── 03-escola-de-formacao-continuada.md
-│   ├── 04-catarinas-por-elas.md
-│   └── 05-implantacao-erp-simulacao.md
+│   ├── 04-programa-combate-violencia-contra-mulher.md
+│   ├── 05-escolas-civico-militares.md
+│   ├── 06-universidade-gratuita.md
+│   └── 07-fumdesc-e-uniedu.md
 └── modelos/
     └── modelo-estudo-de-caso.md
 ```

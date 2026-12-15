@@ -1,4 +1,4 @@
-# Caso 04 | Programa Catarinas por Elas, projetos educacionais de prevenção à violência contra a mulher
+# Caso 04 | Programa Estadual de Combate à Violência contra a Mulher, projetos educacionais
 
 | Organização | Período | Abordagem | Meu papel |
 |---|---|---|---|
@@ -10,7 +10,7 @@
 
 ## Resumo em 30 segundos
 
-O Plano Estadual de Combate à Violência contra a Mulher (2025 a 2035, Decreto 1.042/2025) envolve várias secretarias. Estruturei e acompanhei os projetos da educação dentro do programa, em um ambiente de **alta visibilidade política, muitos órgãos envolvidos e bastante resistência**. Resultados, **830 de 1.038 escolas** alcançadas em uma das ações e **519 comunidades escolares** mobilizadas em outra, com datas que não podiam ser adiadas.
+O Programa Estadual de Combate à Violência contra a Mulher (Plano Estadual 2025 a 2035, Decreto 1.042/2025) envolve várias secretarias. Estruturei e acompanhei os projetos da educação dentro do programa, em um ambiente de **alta visibilidade política, muitos órgãos envolvidos e bastante resistência**. Resultados, **830 de 1.038 escolas** alcançadas em uma das ações e **519 comunidades escolares** mobilizadas em outra, com datas que não podiam ser adiadas.
 
 ---
 
