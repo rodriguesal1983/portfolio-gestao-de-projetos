@@ -140,7 +140,15 @@ SILVA, André Luís Rodrigues da; COSTA, Thais Silva. Programa Universidade Grat
 | 2003 a 2020 | Operadoras de telecom (BRTelecom, NET, Oi, Algar, Vivo) | Especialista em Infraestrutura e Telecom |
 | 2023 até hoje | PMI (capítulos PE e SC), voluntário | Analista de Projetos, Mentor, Diretor de Voluntariado |
 
-**Formação**, MBA em Engenharia de Software (UTFPR), pós-graduações em Gestão de Projetos e em Redes de Computadores (UNINTER), Graduação em Gestão da Tecnologia da Informação (UNISUL).
+**Formação**
+
+| Curso | Instituição | Situação |
+|-------|-------------|----------|
+| Mestrado Profissional em Informática (PPGI), área de concentração Computação Aplicada, linha de pesquisa Engenharia de Software | UTFPR | Em andamento |
+| MBA em Engenharia de Software | UTFPR | Concluído |
+| Pós-graduação em Gestão de Projetos | UNINTER | Concluída |
+| Pós-graduação em Redes de Computadores | UNINTER | Concluída |
+| Graduação em Gestão da Tecnologia da Informação | UNISUL | Concluída |
 
 ---
 
