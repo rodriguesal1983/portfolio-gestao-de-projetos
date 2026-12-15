@@ -114,8 +114,8 @@ SILVA, André Luís Rodrigues da; COSTA, Thais Silva. Programa Universidade Grat
 
 | Iniciativa | Organização | Papel | Período | Destaque |
 |------------|-------------|-------|---------|----------|
-| NextGen | PMI Pernambuco Chapter | Analista de Projetos | 2023 | Projeto reconhecido no PMI LATAM Excellence Awards 2024 |
-| Voluntário em Foco | PMI Santa Catarina Chapter | Voluntário em gestão de projetos | 2024 a 2026 | Estruturação da iniciativa com Termo de Abertura e PM Canvas |
+| NextGen | PMI Pernambuco Chapter | Analista de Projetos | out/2023 a out/2024 | Projeto reconhecido no PMI LATAM Excellence Awards 2024 |
+| Voluntário em Foco | PMI Santa Catarina Chapter | Diretor de Projeto | 2024 a 2026 | Estruturação da iniciativa com Termo de Abertura e PM Canvas |
 | Programa Agentes de Mudança, em parceria com a UFSC | PMI Santa Catarina Chapter | Mentor | 1º semestre de 2026 | Mentoria de alunos de Gerenciamento de Projetos da Engenharia de Produção em soluções para organizações da sociedade civil |
 | Diretoria de Voluntariado | PMI Santa Catarina Chapter | Diretor de Voluntariado | fev/2026 até hoje | Gestão do programa de voluntariado do capítulo |
 
@@ -138,7 +138,7 @@ SILVA, André Luís Rodrigues da; COSTA, Thais Silva. Programa Universidade Grat
 | 2024 a 2026 | SENAI/SC | Especialista em Ensino II |
 | 2020 a 2024 | Secretaria de Estado da Saúde de Santa Catarina | Analista de Redes, depois Analista de Negócios e Sistemas, Analista de Projetos |
 | 2003 a 2020 | Operadoras de telecom (BRTelecom, NET, Oi, Algar, Vivo) | Especialista em Infraestrutura e Telecom |
-| 2023 até hoje | PMI (capítulos PE e SC), voluntário | Analista de Projetos, Mentor, Diretor de Voluntariado |
+| 2023 até hoje | PMI (capítulos PE e SC), voluntário | Analista de Projetos, Diretor de Projeto, Mentor, Diretor de Voluntariado |
 
 **Formação**
 
