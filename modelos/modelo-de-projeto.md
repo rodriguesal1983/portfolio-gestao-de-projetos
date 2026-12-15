@@ -1,4 +1,4 @@
-# Caso NN | Nome do projeto
+# Nome do portfólio, programa ou projeto
 
 | Organização | Período | Abordagem | Meu papel |
 |---|---|---|---|
@@ -8,22 +8,22 @@
 
 ---
 
-## Resumo em 30 segundos
+## Resumo
 
 Problema, o que fiz e o principal resultado em 3 frases, com pelo menos um número.
 
-## 1. Contexto e objetivo
+## Contexto e objetivo
 
 **Cenário inicial.** Como era antes.
 **Objetivo.** O que precisava ser alcançado.
 
-## 2. Meu papel e stakeholders
+## Meu papel e stakeholders
 
 | Stakeholder | Interesse | Como alinhei |
 |---|---|---|
 | | | |
 
-## 3. Planejamento e execução
+## Planejamento e execução
 
 - **Escopo e priorização**
 - **Cronograma e cadência**
@@ -37,17 +37,17 @@ Problema, o que fiz e o principal resultado em 3 frases, com pelo menos um núme
 
 **Ferramentas**
 
-## 4. Desafios e como contornei
+## Desafios e como contornei
 
 Um problema real, a decisão tomada e o efeito.
 
-## 5. Resultados e métricas
+## Resultados e métricas
 
 | Indicador | Antes | Depois |
 |---|---|---|
 | | | |
 
-## 6. Aprendizados
+## Aprendizados
 
 - 
 

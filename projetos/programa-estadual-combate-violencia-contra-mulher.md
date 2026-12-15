@@ -1,4 +1,4 @@
-# Caso 04 | Programa Estadual de Combate à Violência contra a Mulher, projetos educacionais
+# Programa Estadual de Combate à Violência contra a Mulher, projetos educacionais
 
 | Organização | Período | Abordagem | Meu papel |
 |---|---|---|---|
@@ -8,19 +8,19 @@
 
 ---
 
-## Resumo em 30 segundos
+## Resumo
 
 O Programa Estadual de Combate à Violência contra a Mulher (Plano Estadual 2025 a 2035, Decreto 1.042/2025) envolve várias secretarias. Estruturei e acompanhei os projetos da educação dentro do programa, em um ambiente de **alta visibilidade política, muitos órgãos envolvidos e bastante resistência**. Resultados, **830 de 1.038 escolas** alcançadas em uma das ações e **519 comunidades escolares** mobilizadas em outra, com datas que não podiam ser adiadas.
 
 ---
 
-## 1. Contexto e objetivo
+## Contexto e objetivo
 
 **Cenário inicial.** O plano estadual organiza ações de segurança, assistência social, saúde e educação em cinco eixos, com metas intermediárias para 2027 e finais para 2035, sob acompanhamento de um comitê gestor estadual. Cabia à educação transformar as diretrizes em ações concretas nas escolas.
 
 **Objetivo.** Planejar, executar e monitorar os projetos educacionais da secretaria no programa, garantindo alcance nas escolas dentro de datas fixas do calendário (como o Agosto Lilás).
 
-## 2. Meu papel e stakeholders
+## Meu papel e stakeholders
 
 | Stakeholder | Interesse | Como alinhei |
 |---|---|---|
@@ -29,7 +29,7 @@ O Programa Estadual de Combate à Violência contra a Mulher (Plano Estadual 202
 | Áreas internas da secretaria | Carga de trabalho viável | Escopo de cada ação definido antes da mobilização das escolas |
 | Escolas e comunidades escolares | Orientação clara sobre o que fazer | Comunicação e materiais de apoio para execução local |
 
-## 3. Planejamento e execução
+## Planejamento e execução
 
 Estruturei o portfólio de ações da educação no programa:
 
@@ -64,11 +64,11 @@ flowchart LR
 
 **Ferramentas**, PM Canvas, cronograma, matriz de riscos, planilhas de acompanhamento de alcance, sistema estadual de gestão de projetos.
 
-## 4. Desafios e como contornei
+## Desafios e como contornei
 
 **Resistência e muitos donos.** Em um programa com várias secretarias e alta visibilidade, cada órgão tinha sua própria prioridade. Concentrei o esforço no que estava sob responsabilidade da educação, deixando claros os limites de escopo, e usei indicadores simples de alcance para que o avanço ficasse visível a todos sem discussões longas.
 
-## 5. Resultados e métricas
+## Resultados e métricas
 
 | Projeto | Resultado |
 |---|---|
@@ -77,7 +77,7 @@ flowchart LR
 | Eles por ELAS | piloto executado de mar a nov/2026 |
 | PEPPM-SED | plano estruturado e em monitoramento |
 
-## 6. Aprendizados
+## Aprendizados
 
 - Em programas intersetoriais, clareza sobre o que é seu (e o que não é) evita boa parte dos conflitos.
 - Datas fixas pedem cronograma retroativo e marcos de comunicação, não otimismo.

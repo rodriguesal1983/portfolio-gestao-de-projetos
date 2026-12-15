@@ -1,4 +1,4 @@
-# Caso 02 | Governança de portfólio estratégico na educação estadual
+# Governança de portfólio estratégico na educação estadual
 
 | Organização | Período | Abordagem | Meu papel |
 |---|---|---|---|
@@ -8,19 +8,19 @@
 
 ---
 
-## Resumo em 30 segundos
+## Resumo
 
 Atuei no PMO responsável pelo portfólio estratégico da educação estadual, com **mais de 50 projetos** em andamento ao mesmo tempo. Estruturei projetos com artefatos padronizados, monitorei prazos, riscos e indicadores e levei à alta gestão uma visão confiável do andamento. Também usei **Python e pandas** para cruzar bases de dados e apoiar decisões que antes dependiam de conferência manual.
 
 ---
 
-## 1. Contexto e objetivo
+## Contexto e objetivo
 
 **Cenário inicial.** Muitos projetos simultâneos, de áreas diferentes, com níveis desiguais de maturidade. Parte deles não tinha escopo, cronograma ou riscos formalizados, o que dificultava saber o que estava atrasado e por quê.
 
 **Objetivo.** Dar previsibilidade ao portfólio, padronizar a forma de planejar e acompanhar os projetos e oferecer informação confiável para decisão da alta gestão.
 
-## 2. Meu papel e stakeholders
+## Meu papel e stakeholders
 
 Atuei como especialista de PMO, sem autoridade hierárquica sobre as equipes. Minha influência vinha do método, dos dados e da proximidade com os gerentes de cada iniciativa.
 
@@ -31,7 +31,7 @@ Atuei como especialista de PMO, sem autoridade hierárquica sobre as equipes. Mi
 | Secretaria de Estado do Planejamento de Santa Catarina | Aderência à metodologia estadual | Registro e atualização no sistema estadual de gestão de projetos |
 | Outras secretarias e parceiros | Integração em programas intersetoriais | Reuniões de alinhamento e acompanhamento conjunto |
 
-## 3. Planejamento e execução
+## Planejamento e execução
 
 - **Estruturação**, PM Canvas, EAP, cronograma e matriz de riscos para cada iniciativa, conforme a metodologia estadual.
 - **Processos**, mapeamento em BPMN para padronizar a execução e expor gargalos.
@@ -52,13 +52,13 @@ flowchart TD
 
 **Ferramentas**, sistema estadual de gestão de projetos, Excel, Google Workspace, Python (pandas, openpyxl), BPMN, Mermaid.
 
-## 4. Desafios e como contornei
+## Desafios e como contornei
 
 **Influência sem autoridade.** As equipes não respondiam ao PMO. A estratégia foi mostrar utilidade antes de cobrar, ajudando a montar o planejamento junto com o gerente do projeto e transformando o artefato em ferramenta dele, não do PMO.
 
 **Volume.** Com mais de 50 projetos, acompanhar tudo no mesmo nível era inviável. Concentrei o esforço nos projetos de maior visibilidade e risco e usei automação com Python para reduzir o trabalho manual de consolidação.
 
-## 5. Resultados e métricas
+## Resultados e métricas
 
 | Indicador | Resultado |
 |---|---|
@@ -66,17 +66,17 @@ flowchart TD
 | Artefatos padronizados no portfólio | PM Canvas, EAP, matriz de riscos e cronograma |
 | Análises de dados automatizadas | cruzamento de bases de segurança escolar e consolidação de investimentos municipais |
 
-**Projetos do portfólio detalhados neste repositório**
+**Programas e projetos do portfólio detalhados neste repositório**
 
-| Projeto | Destaque | Caso |
-|---|---|---|
-| Escola de Formação Continuada | projeto institucionalizado e em execução | [Caso 03](03-escola-de-formacao-continuada.md) |
-| Programa Estadual de Combate à Violência contra a Mulher | 830 de 1.038 escolas alcançadas em uma das ações | [Caso 04](04-programa-combate-violencia-contra-mulher.md) |
-| Escolas Cívico-Militares | 33 escolas, acima da meta de 21 | [Caso 05](05-escolas-civico-militares.md) |
-| Universidade Gratuita | 184.414 beneficiados | [Caso 06](06-universidade-gratuita.md) |
-| FUMDESC e UNIEDU | 55.209 beneficiados no FUMDESC | [Caso 07](07-fumdesc-e-uniedu.md) |
+| Programa ou projeto | Destaque |
+|---|---|
+| [Escola de Formação Continuada](escola-de-formacao-continuada.md) | projeto institucionalizado e em execução |
+| [Programa Estadual de Combate à Violência contra a Mulher](programa-estadual-combate-violencia-contra-mulher.md) | 830 de 1.038 escolas alcançadas em uma das ações |
+| [Programa Estadual de Escolas Cívico-Militares](escolas-civico-militares.md) | 33 escolas, acima da meta de 21 |
+| [Programa Universidade Gratuita](universidade-gratuita.md) | 184.414 beneficiados |
+| [FUMDESC e UNIEDU](fumdesc-e-uniedu.md) | 55.209 beneficiados no FUMDESC |
 
-## 6. Aprendizados
+## Aprendizados
 
 - PMO que só cobra relatório perde a equipe. PMO que ajuda a planejar ganha dados melhores.
 - Priorizar o acompanhamento por risco e visibilidade é o que torna um portfólio grande gerenciável.

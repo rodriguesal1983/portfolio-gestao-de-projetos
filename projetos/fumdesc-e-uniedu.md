@@ -1,4 +1,4 @@
-# Caso 07 | FUMDESC e UNIEDU, monitoramento de programas de bolsas do ensino superior
+# FUMDESC e UNIEDU, monitoramento de programas de bolsas do ensino superior
 
 | Organização | Período | Abordagem | Meu papel |
 |---|---|---|---|
@@ -8,7 +8,7 @@
 
 ---
 
-## Resumo em 30 segundos
+## Resumo
 
 Acompanhei dois programas estaduais de apoio ao estudante do ensino superior, o **FUMDESC** (Fundo Estadual de Apoio à Manutenção e ao Desenvolvimento da Educação Superior) e as **bolsas UNIEDU**. Ambos funcionam em ciclos semestrais com prazos rígidos para estudantes e instituições. Mantive o status de cada programa alinhado ao cronograma vigente, para que a gestão soubesse sempre a etapa atual e o próximo marco. O FUMDESC registrava **55.209 beneficiados** e **cerca de R$ 515 milhões aplicados** em junho de 2026.
 
@@ -16,13 +16,13 @@ Acompanhei dois programas estaduais de apoio ao estudante do ensino superior, o 
 
 ---
 
-## 1. Contexto e objetivo
+## Contexto e objetivo
 
-**Cenário inicial.** Os dois programas seguem calendários semestrais parecidos, mas com prazos próprios, e convivem no mesmo período com o Universidade Gratuita ([Caso 06](06-universidade-gratuita.md)). Sem um acompanhamento disciplinado, era fácil confundir etapas e datas entre programas.
+**Cenário inicial.** Os dois programas seguem calendários semestrais parecidos, mas com prazos próprios, e convivem no mesmo período com o [Programa Universidade Gratuita](universidade-gratuita.md). Sem um acompanhamento disciplinado, era fácil confundir etapas e datas entre programas.
 
 **Objetivo.** Monitorar cada programa de forma separada e consistente, com status atualizado a cada marco e indicadores consolidados de beneficiados e recursos.
 
-## 2. Meu papel e stakeholders
+## Meu papel e stakeholders
 
 | Stakeholder | Interesse | Como alinhei |
 |---|---|---|
@@ -31,7 +31,7 @@ Acompanhei dois programas estaduais de apoio ao estudante do ensino superior, o 
 | Instituições de ensino superior | Clareza sobre prazos de análise e confirmação | Prazos das instituições acompanhados separadamente dos prazos dos estudantes |
 | Estudantes | Não perder prazos de renovação | Monitoramento das datas-limite de renovação e assinatura |
 
-## 3. Planejamento e execução
+## Planejamento e execução
 
 - **Um cronograma por programa**, mesmo com etapas semelhantes, cada programa acompanhado em sua própria linha do tempo, evitando misturar datas.
 - **Dois prazos por etapa**, o prazo do estudante e o prazo da instituição, que são diferentes e precisam ser monitorados separadamente.
@@ -51,11 +51,11 @@ timeline
 
 **Ferramentas**, sistema estadual de gestão de projetos, cronogramas oficiais dos programas, Google Workspace.
 
-## 4. Desafios e como contornei
+## Desafios e como contornei
 
 **Três programas, calendários parecidos e prazos diferentes.** O risco era atualizar um programa com a etapa de outro. Organizei o acompanhamento por programa e por público (estudantes e instituições) e passei a registrar sempre a etapa vigente com sua data e o próximo marco, o que tornou os status comparáveis e fáceis de auditar.
 
-## 5. Resultados e métricas
+## Resultados e métricas
 
 | Programa | Indicador | Resultado |
 |---|---|---|
@@ -64,7 +64,7 @@ timeline
 | FUMDESC | Recursos aplicados | cerca de **R$ 515 milhões** |
 | UNIEDU e FUMDESC | Ciclos semestrais monitorados | renovação, inscrição e concessão de 2026/1 e 2026/2 |
 
-## 6. Aprendizados
+## Aprendizados
 
 - Processos parecidos pedem mais disciplina, não menos. É justamente a semelhança que causa erro.
 - Separar prazos por público (quem age em cada etapa) torna o risco de atraso visível antes que ele aconteça.

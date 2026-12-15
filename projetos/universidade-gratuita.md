@@ -1,4 +1,4 @@
-# Caso 06 | Programa Universidade Gratuita, monitoramento gerencial
+# Programa Universidade Gratuita, monitoramento gerencial
 
 | Organização | Período | Abordagem | Meu papel |
 |---|---|---|---|
@@ -8,7 +8,7 @@
 
 ---
 
-## Resumo em 30 segundos
+## Resumo
 
 O Universidade Gratuita oferece assistência financeira integral a estudantes de graduação em instituições comunitárias sem fins lucrativos. É um programa de grande escala, com ciclos semestrais de inscrição, concessão e renovação. Atuei no monitoramento gerencial, mantendo o status atualizado a cada etapa dos cronogramas e consolidando indicadores. O programa soma **240.229 inscrições**, **184.414 estudantes beneficiados** e **cerca de R$ 2,26 bilhões aplicados** entre 2023 e 2026. Também escrevi um estudo de caso acadêmico sobre o monitoramento do programa.
 
@@ -16,13 +16,13 @@ O Universidade Gratuita oferece assistência financeira integral a estudantes de
 
 ---
 
-## 1. Contexto e objetivo
+## Contexto e objetivo
 
 **Cenário inicial.** O programa cresceu rapidamente a partir de 2023, com milhares de estudantes por semestre e várias instituições de ensino envolvidas. Cada semestre tem um cronograma próprio de renovação, inscrição, análise documental, recursos e resultado, e a gestão precisava saber, a qualquer momento, em que etapa o ciclo estava e quais eram os números consolidados.
 
 **Objetivo.** Manter um monitoramento confiável do programa, com status atualizado por etapa e indicadores de alcance e de investimento para a alta gestão.
 
-## 2. Meu papel e stakeholders
+## Meu papel e stakeholders
 
 | Stakeholder | Interesse | Como alinhei |
 |---|---|---|
@@ -31,7 +31,7 @@ O Universidade Gratuita oferece assistência financeira integral a estudantes de
 | Instituições de ensino superior | Prazos claros de análise e confirmação | Marcos do cronograma destacados no acompanhamento |
 | Estudantes | Previsibilidade das etapas | Monitoramento dos prazos de renovação e de assinatura de recibos |
 
-## 3. Planejamento e execução
+## Planejamento e execução
 
 - **Monitoramento por ciclo**, cada semestre acompanhado pelas etapas do edital (renovação, correções, inscrição, análise documental, lista preliminar, recursos e resultado final).
 - **Status objetivo**, atualizações curtas e factuais no sistema estadual de gestão de projetos, sempre ligadas à etapa vigente e ao próximo marco.
@@ -51,11 +51,11 @@ flowchart LR
 
 **Ferramentas**, sistema estadual de gestão de projetos, relatórios oficiais do programa, Excel, Google Workspace.
 
-## 4. Desafios e como contornei
+## Desafios e como contornei
 
 **Números que mudam e se confundem.** Em um programa desse porte, "inscrições" e "beneficiados" são indicadores diferentes e fáceis de misturar. Ao revisar o estudo de caso, identifiquei e corrigi valores consolidados que estavam divergentes, separando com clareza inscrições, beneficiados e investimento. Esse cuidado passou a orientar também os reportes à gestão.
 
-## 5. Resultados e métricas
+## Resultados e métricas
 
 | Ano | Inscrições | Beneficiados |
 |---|---:|---:|
@@ -81,7 +81,7 @@ xychart-beta
 
 *Dados de 2026 com referência em maio de 2026. O total de beneficiados vem da consolidação oficial do programa.*
 
-## 6. Aprendizados
+## Aprendizados
 
 - Em programas cíclicos, o melhor status é aquele que diz em que etapa estamos e qual é o próximo marco.
 - Definir com precisão cada indicador é tão importante quanto atualizá-lo.
